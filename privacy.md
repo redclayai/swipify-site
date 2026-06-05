@@ -62,7 +62,7 @@ If we ever change anything in this policy, the "Last updated" date at the top wi
 
 ## Contact
 
-Questions? Reach out: **Danny.Baute@fcmpartners.com**
+Questions? Reach out: **appinfo@redclayai.com**
 
 ---
 
